@@ -1,0 +1,210 @@
+<main class="page">
+  <!-- NAVBAR -->
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="#" class="brand">
+      <span class="brand-icon">W</span>
+      <span>Wallora<span class="brand-dot">.</span></span>
+    </a>
+
+    <nav>
+      <a href="#experience">The experience</a>
+      <a href="#palette">Our palette</a>
+      <a href="#philosophy">Our philosophy</a>
+      <button type="button" class="saved-link" (click)="openSavedProjects()">Saved Projects</button>
+    </nav>
+
+    <button class="login-btn" (click)="openPhotoPicker()">Start a project <span>↗</span></button>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="experience">
+    <!-- LEFT CONTENT -->
+    <div class="hero-content">
+      <div class="eyebrow">
+        <span class="eyebrow-line"></span>
+        THE ART OF LIVING BEAUTIFULLY
+      </div>
+
+      <h1>
+        Your walls.<br />
+        Your world.<br />
+        <em>Your signature.</em>
+      </h1>
+
+      <p class="description">
+        A thoughtful space begins with a beautiful shade. Discover colours, reimagine your walls,
+        and bring your vision of home to life.
+      </p>
+
+      <div class="hero-actions">
+        <button class="login-btn" (click)="openPhotoPicker()">
+          Explore your space <span>↗</span>
+        </button>
+
+        <a href="#palette" class="secondary-link"> Discover our shades <span>↓</span> </a>
+      </div>
+
+      <input
+        type="file"
+        id="roomPhotoInput"
+        accept="image/png,image/jpeg"
+        hidden
+        (change)="onPhotoSelected($event)"
+      />
+
+      <div class="hero-note">
+        <span class="note-line"></span>
+        MADE FOR SPACES THAT FEEL LIKE YOU.
+      </div>
+
+      <div class="hero-index">
+        <span>01</span>
+        <span class="index-divider"></span>
+        THE WALLORA EXPERIENCE
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE LUXURY ROOM PHOTO -->
+    <div class="hero-visual">
+      <div class="visual-topline">
+        <span>THE ART OF INTERIORS</span>
+        <span>EST. FOR YOUR HOME</span>
+      </div>
+
+      <div class="room-scene">
+        <img
+          class="room-photo"
+          src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=90"
+          alt="Luxury contemporary living room interior"
+        />
+
+        <div class="room-photo-overlay"></div>
+      </div>
+
+      <!-- FLOATING SHADE CARD -->
+      <div class="shade-card">
+        <div class="shade-swatch"></div>
+
+        <div class="shade-details">
+          <small>CURATED FOR YOUR SPACE</small>
+          <strong>Quiet Sage</strong>
+          <span>#A8B5A0 · SIGNATURE COLLECTION</span>
+        </div>
+
+        <span class="shade-star">✳</span>
+      </div>
+
+      <div class="vertical-caption">COLOUR · CHARACTER · COMFORT</div>
+    </div>
+  </section>
+
+  <!-- INTRO STRIP -->
+  <section class="intro-strip">
+    <span>01 / OUR PHILOSOPHY</span>
+
+    <p>
+      A home is more than four walls. It is a reflection of everything you are. Let every colour
+      tell your story.
+    </p>
+
+    <span>DESIGNED TO INSPIRE</span>
+  </section>
+
+  <!-- COLOUR PALETTE -->
+  <section class="palette-section" id="palette">
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">
+          <span class="eyebrow-line"></span>
+          THE WALLORA COLLECTION
+        </div>
+
+        <h2>
+          Shades that<br />
+          speak to you.
+        </h2>
+      </div>
+
+      <p class="description">
+        Thoughtfully selected colours to create spaces that feel timeless, warm and uniquely yours.
+      </p>
+    </div>
+
+    <div class="palette">
+      <div class="colour">
+        <div class="swatch sage">
+          <span>01</span>
+        </div>
+        <div class="colour-info">
+          <p>Quiet Sage</p>
+          <small>#A8B5A0 · CALM & NATURAL</small>
+        </div>
+      </div>
+
+      <div class="colour">
+        <div class="swatch clay">
+          <span>02</span>
+        </div>
+        <div class="colour-info">
+          <p>Terracotta Clay</p>
+          <small>#C58A70 · WARM & EARTHY</small>
+        </div>
+      </div>
+
+      <div class="colour">
+        <div class="swatch cream">
+          <span>03</span>
+        </div>
+        <div class="colour-info">
+          <p>Soft Ivory</p>
+          <small>#E8DDC8 · PURE & TIMELESS</small>
+        </div>
+      </div>
+
+      <div class="colour">
+        <div class="swatch olive">
+          <span>04</span>
+        </div>
+        <div class="colour-info">
+          <p>Olive Grove</p>
+          <small>#858B65 · DEEP & GROUNDED</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="palette-footer">
+      <span>COLOURS THAT MAKE A DIFFERENCE</span>
+
+      <a href="#experience"> CREATE YOUR OWN SPACE <span>↗</span> </a>
+    </div>
+  </section>
+
+  <!-- CLOSING SECTION -->
+  <section class="closing-section" id="philosophy">
+    <div class="eyebrow">
+      <span class="eyebrow-line"></span>
+      YOUR HOME, YOUR EXPRESSION
+      <span class="eyebrow-line"></span>
+    </div>
+
+    <h2>
+      Every wall deserves<br />
+      a little imagination.
+    </h2>
+
+    <button class="closing-btn" (click)="openPhotoPicker()">
+      Begin your transformation <span>↗</span>
+    </button>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <a href="#" class="footer-brand"> Wallora<span>.</span> </a>
+
+    <span> DESIGNED WITH CARE · MADE FOR YOUR HOME </span>
+
+    <span> © 2026 WALLORA </span>
+  </footer>
+</main>
